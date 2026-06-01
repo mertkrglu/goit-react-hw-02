@@ -1,0 +1,41 @@
+.transactionHistory {
+  width: 600px;
+  margin: 40px auto;
+  border-collapse: collapse; /* Kenarlıkları birleştirir */
+  box-shadow: 0px 4px 12px rgba(0, 0, 0, 0.08);
+  font-family: sans-serif;
+  border-radius: 4px;
+  overflow: hidden;
+}
+
+.tableHeader {
+  background-color: #00bcd5; /* GoIT tarzı canlı turkuaz mavi */
+  color: #ffffff;
+  font-size: 14px;
+  text-transform: uppercase;
+  letter-spacing: 0.5px;
+  padding: 12px;
+  font-weight: 600;
+}
+
+.tableRow {
+  background-color: #ffffff;
+}
+
+/* Çift numaralı satırların arka planını hafif gri yaparak okumayı kolaylaştırıyoruz */
+.tableRow:nth-child(even) {
+  background-color: #ecf1f4;
+}
+
+.tableData {
+  text-align: center;
+  padding: 12px;
+  font-size: 14px;
+  color: #5c6b73;
+  border: 1px solid #e4e9f0;
+}
+
+/* İşlem türünün (invoice, payment vb.) ilk harfini otomatik büyük yapar */
+.typeColumn {
+  text-transform: capitalize;
+}

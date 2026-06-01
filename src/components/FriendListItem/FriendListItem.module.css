@@ -1,0 +1,38 @@
+.item {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  padding: 15px;
+  background-color: #ffffff;
+  border: 1px solid #e4e9f0;
+  border-radius: 8px;
+  box-shadow: 0px 2px 5px rgba(0, 0, 0, 0.05);
+  width: 120px;
+}
+
+.avatar {
+  border-radius: 8px;
+  background-color: #f3f3f3;
+}
+
+.name {
+  font-size: 16px;
+  font-weight: 700;
+  margin: 10px 0 5px 0;
+  color: #122236;
+}
+
+.status {
+  font-size: 14px;
+  font-weight: 600;
+  margin: 0;
+}
+
+/* Duruma göre çalışacak renk sınıfları */
+.online {
+  color: #4caf50; /* Yeşil */
+}
+
+.offline {
+  color: #f44336; /* Kırmızı */
+}

@@ -9,12 +9,12 @@
   cursor: pointer;
   border: 1px solid #ccc;
   border-radius: 4px;
-  background-color: #f9f9f9;
+  background-color: blue;
 }
 .btn:active {
-  background-color: #e0e0e0;
+  background-color: orange;
 }
 .resetBtn {
-  background-color: #ffdde0;
+  background-color: red;
   border-color: #ffb3b8;
 }

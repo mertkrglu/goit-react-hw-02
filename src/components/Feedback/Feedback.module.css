@@ -1,0 +1,17 @@
+.list {
+  list-style: none;
+  padding: 0;
+  margin: 0;
+}
+.item {
+  font-size: 16px;
+  margin-bottom: 8px;
+}
+.total {
+  font-weight: bold;
+  margin-top: 12px;
+}
+.positive {
+  color: green;
+  font-weight: bold;
+}

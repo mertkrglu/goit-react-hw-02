@@ -1,0 +1,11 @@
+.container {
+  margin-bottom: 20px;
+}
+.title {
+  margin: 0 0 10px 0;
+  font-size: 2rem;
+}
+.text {
+  margin: 0;
+  color: #555;
+}
